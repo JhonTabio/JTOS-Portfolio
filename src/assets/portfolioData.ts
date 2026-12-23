@@ -87,7 +87,7 @@ export const projects = [
     slug: "crafts-website/",
     summary: "The official website for University of Central Florida's Hybrid Sustainable Energy Systems CRAFTS library",
     stack: ["Javascript", "PHP", "WordPress", "Plugins", "HTML/CSS"],
-    url: "www.cecs.ucf.edu/crafts"
+    url: "https://www.cecs.ucf.edu/crafts"
   },
   {
     name: "CommandBlock Language Server",
