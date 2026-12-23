@@ -11,7 +11,7 @@ function CLI()
     initialize();
     document.title = "Jhon Tabio | Terminal"
     const favicon = document.querySelector("link[rel~='icon']") as HTMLLinkElement
-      if (favicon) favicon.href = "https://cdn-icons-png.freepik.com/512/14627/14627773.png?ga=GA1.1.1776313894.1759613306"
+      if (favicon) { favicon.type = "image/png"; favicon.href = "https://cdn-icons-png.freepik.com/512/14627/14627773.png?ga=GA1.1.1776313894.1759613306"; }
   }, []);
 
   const cmdRef = useRef<HTMLInputElement>(null);
@@ -25,8 +25,6 @@ function CLI()
 
   return(
     <>
-      <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet"/>
-
       <div id="cli_container" onClick={() => cmdRef.current!.focus({preventScroll: true})}>
         <BootSequence/>
         <div id="cli_terminal">
