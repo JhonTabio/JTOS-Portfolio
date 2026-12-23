@@ -14,7 +14,7 @@ function GUI()
     document.title = "Jhon Tabio | Desktop"
 
     const favicon = document.querySelector("link[rel~='icon']") as HTMLLinkElement
-      if (favicon) favicon.href = "https://cdn-icons-png.freepik.com/512/14529/14529714.png?ga=GA1.1.1776313894.1759613306";
+      if (favicon) { favicon.type = "image/png"; favicon.href = "https://cdn-icons-png.freepik.com/512/14529/14529714.png?ga=GA1.1.1776313894.1759613306"; }
   }, []);
 
   const { windows, createWindow } = useWindowManager();
