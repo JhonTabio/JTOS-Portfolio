@@ -1,4 +1,5 @@
 import React from "react";
+import { profile } from "../assets/portfolioData";
 import { changeDirectories, concatenateFile, currentDirectory, changeColor, listDir, listOtherDir } from "./utils";
 
 export const CMDS = ["help", "ls", "cat", "welcome", "banner", "echo", "cd",
@@ -445,7 +446,7 @@ export function commandProcess(cmd: string): React.ReactNode
       );
       break;
 
-    case "whoami"://TODO: Use API to fetch from github instead 
+    case "whoami":
       if (evaluatedParts.length != 1)
         return(
           <div id="cli_error">
@@ -455,8 +456,12 @@ export function commandProcess(cmd: string): React.ReactNode
 
         ret =
         <div> 
-          Hey! I am Jhon Tabio. I am the creator of JTOS, the operating system the server you are currently connected to is using.<br/>
-          Currently an undergraduate student that is pursuing a Bachelors in Computer Science at the University of Central Florida. Throughout my educational and professional career, I have adopted various industry and social skills that allows me to easily integrate myself in any sort of team environment. Every day I work towards refining my skills in C / C++ / C#, Java, Javascript, Typescript, Python, and HTML / CSS using tools such as Visual Studio / Visual Studio Code, VIM / NeoVim, Git, and GitHub. One of my greatest achievements is having the chance to work alongside Microsoft and their TEALS division to bring more accessibility of computer science to High schools that did not have a strong CS program. I was able to gather the communication skills and patience to teach a group of high schoolers about the fundamentals of programming.
+          Hey! I am {profile.name}, the creator of JTOS, a simulated computing environment.<br/>
+          {profile.role} — {profile.focus}.<br/>
+          {profile.education}.<br/>
+          {profile.summary}<br/>
+          I have experience in software engineering, Linux infrastructure, technical support, and programming instruction.<br/>
+          Email: <a href={`mailto:${profile.email}`}>{profile.email}</a> · <a href={profile.github}>GitHub</a><br/>
           <br/>
         </div>
         break;
