@@ -6,7 +6,7 @@ export const profile = {
   education: "B.S. Computer Science, Minor in Mathematics — University of Central Florida (2025)",
   github: "https://github.com/JhonTabio",
   email: "JhonTabioCS@gmail.com",
-  linkedin: "www.linkedin.com/in/jhontabio",
+  linkedin: "https://www.linkedin.com/in/jhontabio",
   resume: "",
   portrait: "/me.jpg",
   cli: "/cli",
